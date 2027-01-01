@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>A Little Surprise For You</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Swiper CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+  >
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Fireworks Background -->
+  <canvas id="fireworksCanvas"></canvas>
+
+  <!-- =========================
+       FIRST SCREEN
+  ========================== -->
+
+  <main id="welcomeScreen" class="welcome-screen">
+
+    <div class="welcome-content">
+
+      <p class="small-heading">A LITTLE SOMETHING FOR NENE</p>
+
+      <h1>
+        I have something<br>
+        <span>special for you.</span>
+      </h1>
+
+      <p class="welcome-description">
+        There is a little surprise waiting.
+        Take a moment and open it.
+      </p>
+
+      <!-- Clickable Flower -->
+      <button
+        class="flower-button"
+        id="flowerButton"
+        aria-label="Open your surprise"
+      >
+
+        <div class="flower">
+
+          <div class="petal petal-1"></div>
+          <div class="petal petal-2"></div>
+          <div class="petal petal-3"></div>
+          <div class="petal petal-4"></div>
+          <div class="petal petal-5"></div>
+          <div class="petal petal-6"></div>
+          <div class="flower-center"></div>
+
+        </div>
+
+        <span class="flower-stem"></span>
+
+      </button>
+
+      <p class="click-text">CLICK THE FLOWER TO OPEN</p>
+
+    </div>
+
+  </main>
+
+
+  <!-- =========================
+       SURPRISE SCREEN
+  ========================== -->
+
+  <main id="surpriseScreen" class="surprise-screen hidden">
+
+    <section class="hero-section">
+
+      <p class="small-heading">TO SOMEONE VERY SPECIAL</p>
+
+      <h1>
+        Happy New Year,
+        <span>My Love.</span>
+      </h1>
+
+      <p class="hero-description">
+        Another year, another chapter,
+        and more beautiful memories to make together.
+      </p>
+
+      <div class="gold-divider"></div>
+
+      <p class="year-text">WELCOME TO 2027</p>
+
+    </section>
+
+
+    <!-- =========================
+         PHOTO GALLERY
+    ========================== -->
+
+    <section class="gallery-section">
+
+      <p class="section-label">OUR LITTLE MEMORIES</p>
+
+      <h2>Every picture tells our story.</h2>
+
+      <p class="gallery-description">
+        Some moments become memories.
+        Some memories become treasures.
+      </p>
+
+
+      <!-- Swiper Gallery -->
+
+      <div class="swiper memorySwiper">
+
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide memory-slide">
+            <img
+              src="images/nene1.jpg"
+              alt="Our first memory"
+            >
+          </div>
+
+
+          <div class="swiper-slide memory-slide">
+            <img
+              src="images/nene4.jpg"
+              alt="Our first memory"
+            >
+          </div>
+
+
+
+
+          <div class="swiper-slide memory-slide">
+            <img
+              src="images/nene5.jpg"
+              alt="Our first memory"
+            >
+          </div>
+
+
+
+
+          <div class="swiper-slide memory-slide">
+            <img
+              src="images/nene7.jpg"
+              alt="Our first memory"
+            >
+          </div>
+
+
+
+
+          <div class="swiper-slide memory-slide">
+            <img
+              src="images/nene8.jpg"
+              alt="Our first memory"
+            >
+          </div>
+
+          <div class="swiper-slide memory-slide">
+            <img
+              src="images/nene2.jpg"
+              alt="A special memory"
+            >
+          </div>
+
+          <div class="swiper-slide memory-slide">
+            <img
+              src="images/nene9.jpg"
+              alt="A beautiful moment"
+            >
+          </div>
+
+          <!-- Add more photos here -->
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="swiper-pagination memory-pagination"></div>
+
+      </div>
+
+      <p class="swipe-hint">
+        SWIPE TO SEE MORE MEMORIES
+      </p>
+
+    </section>
+
+
+    <!-- =========================
+         LOVE LETTER
+    ========================== -->
+
+    <section class="letter-section">
+
+      <div class="letter-card">
+
+        <p class="section-label">A MESSAGE FROM MY HEART</p>
+
+        <h2>To My Favorite Person</h2>
+
+        <div class="letter-divider"></div>
+
+        <p>
+          As this year comes to an end, I just want to say
+          how thankful I am to have you in my life.
+        </p>
+
+        <p>
+          Thank you for all the smiles, the little moments,
+          and the memories that make my days more beautiful.
+        </p>
+
+        <p>
+          I hope this new year brings you happiness,
+          success, good health, and everything your heart wishes for.
+        </p>
+
+        <p>
+          No matter what happens, I hope we continue making
+          beautiful memories together.
+        </p>
+
+        <p>
+            From neath i want to told you i love u sm babe never change , 
+        </p>
+
+        <p class="love-ending">
+          Here's to another year of us.
+        </p>
+
+        <p class="signature">
+          With all my love.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         FINAL SECTION
+    ========================== -->
+
+    <section class="final-section">
+
+      <div class="final-line"></div>
+
+      <h2>
+        My favorite part of every year
+        <span>is having you in it.</span>
+      </h2>
+
+      <p>Forever grateful for you.</p>
+
+      <button id="fireworksButton" class="fireworks-button">
+        Celebrate Our New Year
+      </button>
+
+      <p class="footer-text">
+        MADE WITH LOVE · 2027
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <!-- Swiper JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
